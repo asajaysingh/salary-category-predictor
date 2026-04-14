@@ -21,3 +21,10 @@ This project predicts whether a person has a High or Low salary based on:
 
 2. Predict:
    python predict.py
+
+   ## 📌 Example
+Input:
+Age = 29, Experience = 4
+
+Output:
+High Salary 💰
